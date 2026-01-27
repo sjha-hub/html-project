@@ -17,7 +17,7 @@ h2 {
 .product-card {
     background-color: rgb(182, 194, 235);         /* White background */
     width: 300px;                    /* Box width */
-    
+    margin: auto;
     /* When you write margin: auto, the browser automatically calculates equal left and right spaces
 — this pushes the element to the center horizontally. */
     padding: 15px;                   /* Inner spacing inside box */
