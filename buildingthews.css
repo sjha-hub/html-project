@@ -9,8 +9,9 @@ h2 {
     color: rgb(55, 55, 164);
 }
 .section-title { 
-    color: purple; 
+    color: rgb(12, 12, 12); 
     margin-bottom: 10px; 
+    font-size: larger;
 }
 
 
@@ -39,8 +40,8 @@ h2 {
 }
 /* Product Description */
 .description {
-    color: dimgray;                  /* Gray text */
-    font-size: 14px;                 /* Small readable text */
+    color: rgb(0, 0, 0);                  /* Gray text */
+    font-size: 20px;                 /* Small readable text */
     margin: 10px 0;                  /* Space above and below */
 }
 /* Product Price */
