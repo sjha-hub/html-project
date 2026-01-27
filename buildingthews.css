@@ -1,0 +1,16 @@
+/* For text-based header (easiest) */
+h1 {
+  text-align: center;
+}
+h2 {
+    color: rgb(55, 55, 164);
+}
+.section-title { 
+    color: purple; 
+    margin-bottom: 10px; 
+}
+
+flower-card {
+    color: blue;
+}
+
