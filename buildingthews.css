@@ -46,14 +46,14 @@ h2 {
 }
 /* Product Price */
 .price {
-    color: rgb(43, 52, 177);                      /* Red price text */
+    color: rgb(208, 16, 131);                      /* Red price text */
     font-weight: bold;               /* Bold text */
     margin-bottom: 15px;             /* Space below price */
 }
 /* Button Styling */
 button {
     background-color: rgb(55, 55, 97);          /* Blue button */
-    color: white;                    /* White text */
+    color: rgb(255, 255, 255);                    /* White text */
     padding: 10px 20px;  
       /* Inner space (top-bottom, left-right) */
     border: none;                    /* No border */
@@ -61,7 +61,7 @@ button {
 }
 /* Button hover effect */
 button:hover {
-    background-color: darkblue;      /* Darker blue on hover */
+    background-color: rgb(48, 11, 181);      /* Darker blue on hover */
 }
 
 
