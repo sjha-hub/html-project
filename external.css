@@ -1,0 +1,30 @@
+body {
+align-items: center;      
+}
+
+
+
+.product {
+background color: black;                  
+font size: 15px;
+
+
+}
+
+.description {
+
+background color: black;                  
+font size: 15px; 
+}
+
+.price {
+background color: black;                  
+font size: 15px;
+}
+
+button {
+background color: blue;          
+color: white;  
+font size : 15px  
+         
+}
